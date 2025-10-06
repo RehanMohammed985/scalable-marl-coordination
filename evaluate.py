@@ -1,9 +1,9 @@
-import argparse, torch, numpy as np
+import argparse, torch, numpy as np  # pyright: ignore[reportMissingImports]
 from envs.simple_grid import SimpleMultiAgentGrid
 from models.policy import GNNPolicy
 
 def build_adj(positions, comm_radius=2.5):
-    import torch
+    import torch  # pyright: ignore[reportMissingImports]
     N = len(positions)
     adj = torch.zeros((N,N), dtype=torch.float32)
     for i in range(N):
